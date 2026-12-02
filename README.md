@@ -1,4 +1,4 @@
-# Simulador de Arquitetura (Cuca 2.0) em Java
+# Simulador de Arquitetura em Java
 
 Simulador de uma arquitetura microprogramada (disciplina OAC, UESC). O projeto tem:
 
