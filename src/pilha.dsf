@@ -1,0 +1,14 @@
+resultado
+move 1 %REG0
+call a
+move %REG0 resultado
+jmp fim
+a:
+add 10 %REG0
+call b
+add 100 %REG0
+ret
+b:
+add 1000 %REG0
+ret
+fim:

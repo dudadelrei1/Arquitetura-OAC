@@ -1,0 +1,9 @@
+maior
+move 12 %REG0
+move 30 %REG1
+jlw %REG0 %REG1 pegaSegundo
+move %REG0 maior
+jmp fim
+pegaSegundo:
+move %REG1 maior
+fim:

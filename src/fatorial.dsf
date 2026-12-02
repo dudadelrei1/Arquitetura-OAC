@@ -1,0 +1,10 @@
+resultado
+move 1 %REG0
+move 6 %REG1
+laco:
+imul %REG1 %REG0
+add -1 %REG1
+jz fim
+jmp laco
+fim:
+move %REG0 resultado

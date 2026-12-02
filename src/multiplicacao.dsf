@@ -1,0 +1,16 @@
+resultado
+move 6 %REG0
+move 7 %REG1
+call multiplica
+move %REG2 resultado
+jmp fim
+multiplica:
+move 0 %REG2
+soma:
+add %REG0 %REG2
+add -1 %REG1
+jz volta
+jmp soma
+volta:
+ret
+fim:
